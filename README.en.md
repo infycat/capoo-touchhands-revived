@@ -1,4 +1,4 @@
-# <img src="assets/icons/192.png" width="72" height="72" alt=""> capoo-touchhands-revived | Capoo Touch Hands: Original Gameplay Preservation Edition
+<h1><img src="assets/icons/192.png" width="72" height="72" align="absmiddle" alt=""> capoo-touchhands-revived</h1>
 
 [繁體中文](README.md) · [简体中文](README.zh-CN.md) · **English**
 
