@@ -1,4 +1,4 @@
-<h1><img src="assets/icons/192.png" width="72" height="72" align="absmiddle" alt=""> capoo-touchhands-revived</h1>
+<h1><img src="assets/icons/192.png" width="48" height="48" align="absmiddle" alt=""> capoo-touchhands-revived</h1>
 
 [繁體中文](README.md) · **简体中文** · [English](README.en.md)
 
