@@ -1,4 +1,4 @@
-# capoo-touchhands-revived｜Capoo 摸摸手原版玩法保存版
+# <img src="assets/icons/192.png" width="72" height="72" alt=""> capoo-touchhands-revived｜Capoo 摸摸手原版玩法保存版
 
 [繁體中文](README.md) · **简体中文** · [English](README.en.md)
 
